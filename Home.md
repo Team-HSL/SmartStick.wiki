@@ -1,2 +1,2 @@
 Welcome to the SmartStick wiki!
-Go back to your research!
+Help us OR go back to your research!
